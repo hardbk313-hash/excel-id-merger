@@ -1,0 +1,31 @@
+{
+  "name": "同一IDのExcelファイル統合アプリ",
+  "short_name": "Excel統合",
+  "description": "複数のExcelファイルにある同じIDのタブを、1行＝1IDの集計表にまとめるオフライン対応アプリ（ブラウザ内で処理し、データは外部に送信しません）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0f6b66",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
