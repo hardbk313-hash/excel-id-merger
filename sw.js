@@ -1,5 +1,5 @@
 /* Excel ID統合アプリ — offline cache (this folder only) */
-const CACHE_NAME = 'excel-id-merger-v3';
+const CACHE_NAME = 'excel-id-merger-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
